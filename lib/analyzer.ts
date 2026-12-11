@@ -285,7 +285,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Easy · 1 hour",
       impact: "High",
       tool: "Google Search Console + Google Business Profile",
-      serviceName: "Soulful Labs Growth Engine",
+      serviceName: "Pop Station Growth Engine",
       subScore: "Website",
     }),
   },
@@ -300,7 +300,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Medium · an afternoon",
       impact: "High",
       tool: "Zapier or Make, then custom AI agents",
-      serviceName: "Soulful Labs Accelerator",
+      serviceName: "Pop Station Accelerator",
       subScore: "Automation",
     }),
   },
@@ -315,7 +315,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Medium · a day",
       impact: "High",
       tool: "A simple landing page + email capture (e.g. ConvertKit)",
-      serviceName: "Soulful Labs Growth Engine",
+      serviceName: "Pop Station Growth Engine",
       subScore: "Website",
     }),
   },
@@ -330,7 +330,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Easy · 2 hours",
       impact: "High",
       tool: "Microsoft Clarity (free heatmaps)",
-      serviceName: "Soulful Labs Growth Engine",
+      serviceName: "Pop Station Growth Engine",
       subScore: "Website",
     }),
   },
@@ -345,7 +345,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Medium · a day",
       impact: "Medium",
       tool: "An AI support assistant / helpdesk",
-      serviceName: "Soulful Labs Accelerator",
+      serviceName: "Pop Station Accelerator",
       subScore: "Retention",
     }),
   },
@@ -360,7 +360,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Easy · 1 hour",
       impact: "Medium",
       tool: "Google Analytics 4 or Plausible",
-      serviceName: "Soulful Labs Scale OS",
+      serviceName: "Pop Station Scale OS",
       subScore: "Data",
     }),
   },
@@ -375,7 +375,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Easy · 2 hours",
       impact: "Medium",
       tool: "A simple brand & message guide",
-      serviceName: "Soulful Labs Launchpad",
+      serviceName: "Pop Station Launchpad",
       subScore: "Website",
     }),
   },
@@ -390,7 +390,7 @@ const BN_BANK: Record<string, BnTemplate> = {
       effortTag: "Involved · a week",
       impact: "Medium",
       tool: "Process docs + an automation layer",
-      serviceName: "Soulful Labs Scale OS",
+      serviceName: "Pop Station Scale OS",
       subScore: "Automation",
     }),
   },
@@ -727,7 +727,7 @@ function pickService(
   if (stage === "Startup") {
     return {
       badge: "Recommended",
-      name: "Soulful Labs Launchpad",
+      name: "Pop Station Launchpad",
       reason: `You're building momentum. A sharp digital foundation and an AI-ready presence will help you get found and convert your first wave of ${v.audience}.`,
       outcomes: [
         "Launch a high-converting online presence",
@@ -741,7 +741,7 @@ function pickService(
   if (automation && (stage === "Scale" || stage === "Mature")) {
     return {
       badge: "Recommended",
-      name: "Soulful Labs Accelerator",
+      name: "Pop Station Accelerator",
       reason:
         "Your business has real traction but leans on manual processes. Custom internal AI tools will cut repetitive work and let your team scale without adding headcount.",
       outcomes: [
@@ -756,7 +756,7 @@ function pickService(
   if (leadGen) {
     return {
       badge: "Recommended",
-      name: "Soulful Labs Growth Engine",
+      name: "Pop Station Growth Engine",
       reason: `You have a strong offer, but demand isn't compounding yet. An AI-driven growth system will boost visibility and turn more visitors into ${v.leadsPlural}.`,
       outcomes: [
         "Increase visibility where buyers look",
@@ -769,7 +769,7 @@ function pickService(
   }
   return {
     badge: "Recommended",
-    name: "Soulful Labs Scale OS",
+    name: "Pop Station Scale OS",
     reason:
       "You've proven the model — now it's about compounding. An AI operating system unifies your data, automations, and growth so the whole business scales as one.",
     outcomes: [

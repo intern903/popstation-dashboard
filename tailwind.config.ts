@@ -15,7 +15,7 @@ const config: Config = {
     },
     extend: {
       colors: {
-        // ── Soulful Labs official palette (Berry & Marigold direction) ──
+        // ── Pop Station official palette (Berry & Marigold direction) ──
         cream: "#FAF0E0",
         "cream-deep": "#F3E4CC",
         plum: "#5C1840",

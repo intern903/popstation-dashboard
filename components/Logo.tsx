@@ -1,6 +1,6 @@
 /**
- * Soulful Labs logo lockups.
- *  - <SoulWordmark/>  the "s○ulful labs" wordmark (Dot is the o), optional
+ * Pop Station logo lockups.
+ *  - <SoulWordmark/>  the "p○p station" wordmark (Dot is the o), optional
  *    marigold tagline pill. `light` for deep-plum grounds.
  *  - <DotDashMark/>   the Dot-and-Dash mark (berry circle + marigold pill),
  *    the app icon / social avatar.
@@ -22,7 +22,7 @@ export function SoulWordmark({
   return (
     <span
       role="img"
-      aria-label="soulful labs"
+      aria-label="pop station"
       className={`inline-flex flex-col items-start gap-[0.11em] ${className}`}
       style={{ fontFamily: "var(--font-outfit), sans-serif", color: ink, ...style }}
     >
@@ -30,7 +30,7 @@ export function SoulWordmark({
         className="inline-flex items-center font-bold leading-[0.9] tracking-[-0.025em] whitespace-nowrap"
         style={{ fontSize: "1em" }}
       >
-        s
+        p
         <svg
           viewBox="0 0 20 20"
           aria-hidden="true"
@@ -42,7 +42,7 @@ export function SoulWordmark({
           <circle cx="8.3" cy="8.9" r="1.35" fill="#1A0F16" />
           <circle cx="14.1" cy="8.9" r="1.35" fill="#1A0F16" />
         </svg>
-        ulful&nbsp;labs
+        p&nbsp;station
       </span>
       {tagline && (
         <span

@@ -112,7 +112,7 @@ export function VoiceButton({
         type="button"
         onClick={toggle}
         aria-pressed={listening}
-        aria-label={listening ? "Stop listening" : "Talk to Soulful"}
+        aria-label={listening ? "Stop listening" : "Talk to Pop Station"}
         className={cn(
           "group relative inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marigold",
           listening
@@ -130,7 +130,7 @@ export function VoiceButton({
         ) : (
           <MicOff className="h-4 w-4" />
         )}
-        {listening ? "Listening…" : "Talk to Soulful"}
+        {listening ? "Listening…" : "Talk to Pop Station"}
       </button>
       {note && <span className="max-w-[220px] text-[11px] text-cream/60">{note}</span>}
     </div>

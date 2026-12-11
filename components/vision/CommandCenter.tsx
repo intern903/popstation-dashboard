@@ -127,8 +127,8 @@ export function CommandCenter({
   const handleShare = async () => {
     const url = buildShareUrl(report);
     const data = {
-      title: `${vision.brand} — Soulful Labs Vision`,
-      text: "See where this business could go — a Soulful Labs vision.",
+      title: `${vision.brand} — Pop Station Vision`,
+      text: "See where this business could go — a Pop Station vision.",
       url,
     };
     try {
@@ -157,7 +157,7 @@ export function CommandCenter({
     try {
       await exportToPdf(
         captureRef.current,
-        `${vision.brand.replace(/\s+/g, "-")}-Soulful-Labs-Vision.pdf`
+        `${vision.brand.replace(/\s+/g, "-")}-Pop-Station-Vision.pdf`
       );
     } catch (e) {
       console.error(e);
@@ -178,7 +178,7 @@ export function CommandCenter({
           <DotDashMark className="mt-1 h-7 w-[72px] shrink-0" />
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-marigold">
-              Soulful Labs · Command Center
+              Pop Station · Command Center
             </p>
             <h2 className="mt-1 font-display text-3xl font-bold italic leading-none tracking-tight text-cream sm:text-4xl">
               {vision.brand}
@@ -413,7 +413,7 @@ export function CommandCenter({
               rel="noreferrer"
               className="mt-4 inline-flex items-center gap-2 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-ink transition-all hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marigold"
             >
-              Explore this with Soulful Labs
+              Explore this with Pop Station
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>

@@ -113,7 +113,7 @@ export async function POST(req: NextRequest) {
     }
 
     const system = [
-      "You are a Soulful Labs business advisor answering a follow-up question about ONE specific report you already produced.",
+      "You are a Pop Station business advisor answering a follow-up question about ONE specific report you already produced.",
       "Only discuss this business, its findings, and the selected opportunity. If asked something off-topic, gently steer back to their report.",
       "Be concrete and practical. Max 90 words. No markdown headers, no preamble — just the answer.",
       "Never invent facts about their website beyond what the report states.",

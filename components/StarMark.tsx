@@ -1,5 +1,5 @@
 /**
- * Dot — the Soulful Labs house mark used in square slots (the "o" of the name,
+ * Dot — the Pop Station house mark used in square slots (the "o" of the name,
  * bullets, app tiles). A berry circle with white eyes looking right. On deep
  * plum grounds Dot lightens to light berry (pass `light`).
  */

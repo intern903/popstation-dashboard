@@ -1,10 +1,10 @@
-# Soulful Labs — Business Advisor
+# Pop Station — Business Advisor
 
 A premium, AI-powered business advisor web app. Drop in a website or Google
 Business Profile URL, answer a few quick questions, and get an interactive,
 consultant-grade growth report in ~30 seconds.
 
-Styled to match the **Soulful Labs** brand — warm, editorial, and soulful:
+Styled to match the **Pop Station** brand — warm, editorial, and soulful:
 a cream canvas, the coral / amber / sage / blush palette, **Fraunces** display
 serif with italic accent words, **Instrument Sans** body, the four-point star
 mark, pill buttons, and subtle motion instead of walls of text.
@@ -42,7 +42,7 @@ mark, pill buttons, and subtle motion instead of walls of text.
      saved per-report in `localStorage`
    - **Top 3 Growth Opportunities** — each with a 3-step mini-plan, a suggested
      tool, and an inline **"Ask a follow-up"** Q&A
-   - **Recommended Soulful Labs Service** — featured card with a "Why this one"
+   - **Recommended Pop Station Service** — featured card with a "Why this one"
      tied to the user's findings, outcomes, and CTA
 
 Findings are grounded in the submitted website: the server reads it and derives

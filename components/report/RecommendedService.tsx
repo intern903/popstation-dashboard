@@ -12,7 +12,7 @@ import type { RecommendedService as Service } from "@/lib/types";
 export function RecommendedService({ service }: { service: Service }) {
   return (
     <section>
-      <SectionHeader index="04" title="Recommended Soulful Labs Service" />
+      <SectionHeader index="04" title="Recommended Pop Station Service" />
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}

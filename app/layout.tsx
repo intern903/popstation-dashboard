@@ -22,7 +22,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Soulful Labs — Vision Command Center",
+  title: "Pop Station — Vision Command Center",
   description:
     "From expertise to ecosystem. See where your business is today — and everywhere it could go.",
 };

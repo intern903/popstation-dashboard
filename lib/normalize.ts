@@ -132,7 +132,7 @@ function bottlenecks(v: unknown, fb: Bottleneck[]): Bottleneck[] {
         effortTag: str(o.effortTag, b?.effortTag ?? "Medium · a few hours"),
         impact: oneOf(o.impact, IMPACTS, b?.impact ?? "Medium"),
         tool: str(o.tool, b?.tool ?? ""),
-        serviceName: str(o.serviceName, b?.serviceName ?? "Soulful Labs"),
+        serviceName: str(o.serviceName, b?.serviceName ?? "Pop Station"),
         subScore: oneOf(o.subScore, SUB_SCORE_KEYS, b?.subScore ?? "Website"),
       };
     })
